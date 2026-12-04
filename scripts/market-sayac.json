@@ -1,15 +1,15 @@
 {
-  "toplam": 107,
+  "toplam": 108,
   "kategoriler": [
     {
       "ad": "Oyunlar",
       "simge": "🎮",
-      "sayi": 7
+      "sayi": 14
     },
     {
       "ad": "Simülasyon",
       "simge": "🧪",
-      "sayi": 18
+      "sayi": 25
     },
     {
       "ad": "Yapay Zekâ",
@@ -19,27 +19,27 @@
     {
       "ad": "Araçlar",
       "simge": "🛠️",
-      "sayi": 17
+      "sayi": 30
     },
     {
       "ad": "Üretkenlik",
       "simge": "⚡",
-      "sayi": 9
+      "sayi": 18
     },
     {
       "ad": "Web / OS",
       "simge": "🖥️",
-      "sayi": 7
+      "sayi": 14
     },
     {
       "ad": "Eğitim",
       "simge": "🎓",
-      "sayi": 1
+      "sayi": 3
     },
     {
       "ad": "Diğer",
       "simge": "📦",
-      "sayi": 44,
+      "sayi": 0,
       "aciklama": "tanıtım sayfaları, ilan platformu ve daha fazlası"
     }
   ]
