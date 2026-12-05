@@ -18,7 +18,7 @@
 
 ## ✴️ Numex nedir?
 
-2021'de İstanbul'da tek bir soruyla başladık: *"Türkçe konuşan, Türk kültürünü anlayan bir yapay zekâ
+İstanbul'da tek bir soruyla başladık: *"Türkçe konuşan, Türk kültürünü anlayan bir yapay zekâ
 neden yok?"* Bugün aynı **Core — Beyin** üzerinde çalışan bir ürün ailesiyiz: sohbet asistanından
 kod ajanına, doğrulanmış testlerden açık kaynak uygulama marketine.
 
