@@ -1,5 +1,5 @@
 {
-  "toplam": 112,
+  "toplam": 115,
   "kategoriler": [
     {
       "ad": "Oyunlar",
@@ -39,7 +39,7 @@
     {
       "ad": "Diğer",
       "simge": "📦",
-      "sayi": 4,
+      "sayi": 7,
       "aciklama": "tanıtım sayfaları, ilan platformu ve daha fazlası"
     }
   ]
