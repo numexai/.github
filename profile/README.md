@@ -70,6 +70,7 @@ kod ajanına, doğrulanmış testlerden açık kaynak uygulama marketine.
 | Ürün | Ne yapar |
 |---|---|
 | 🧊 [**Numex 3D**](https://3d.numexai.com.tr) | Tariften üretilen, parçalanabilir ve hareketli 3B modeller; GLB olarak ücretsiz indirilir (CC BY 4.0) |
+| ✨ [**Numex Görsel**](https://gorsel.numexai.com.tr) | Öğrenciler için ücretsiz resimler — hayvan, taşıt, doğa, yiyecek ve eşya resimleri; yazdırmaya hazır boyama sayfaları ve mandala; üyeliksiz indirilir |
 | 🌌 [**Numex Evren**](https://evren.numexai.com.tr) | Güneş sistemi kütüphanesi — üç boyutlu, eğitim amaçlı |
 | 🗺️ [**Numex Türkiye haritası**](https://turkiye.numexai.com.tr) | İnteraktif Türkiye coğrafya haritası — eğitim amaçlı |
 | 📄 [**Numex CV**](https://cv.numexai.com.tr) | Ücretsiz, reklamsız, üyeliksiz CV hazırlayıcı — 6 şablon, canlı A4 önizleme, tek tıkla PDF; bilgiler yalnız tarayıcıda kalır |
