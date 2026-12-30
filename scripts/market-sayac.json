@@ -1,10 +1,10 @@
 {
-  "toplam": 136,
+  "toplam": 138,
   "kategoriler": [
     {
       "ad": "Oyunlar",
       "simge": "🎮",
-      "sayi": 17
+      "sayi": 18
     },
     {
       "ad": "Simülasyon",
@@ -29,7 +29,7 @@
     {
       "ad": "Web / OS",
       "simge": "🖥️",
-      "sayi": 32
+      "sayi": 33
     },
     {
       "ad": "Eğitim",
